@@ -1,43 +1,23 @@
-"use client";
-import { useEffect, useState } from "react";
 import Quiz from "../../components/quiz";
-import Layout from "../../components/layout";
+import data from "./location.json";
 
-interface name {
-  question: string[];
-  answer: string;
-}
+export const metadata = { title: "MLB" };
 
-export default function Names() {
-  const [names, setnames] = useState<name[]>([]);
-
-  useEffect(() => {
-    import("./location.json")
-      .then((data) => {
-        const shufflednames = shuffleArray(data.default);
-        setnames(shufflednames);
-      })
-      .catch((error) => console.error("Error loading names:", error));
-  }, []);
-
-  const shuffleArray = (array: name[]) => {
-    for (let i = array.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [array[i], array[j]] = [array[j], array[i]];
-    }
-    return array;
-  };
-
+export default function Page() {
   return (
-    <Layout>
-      {names.length > 0 && (
-        <Quiz
-          data={names}
-          questionTitle="MLB team:"
-          inputPlaceholder="Enter team name"
-          quizTitle="MLB city-name Quiz"
-        />
-      )}
-    </Layout>
+    <Quiz
+      data={data}
+      quizTitle="MLB"
+      intro="We name the city, you name the team. Nickname only is fine."
+      questionTitle="City"
+      inputPlaceholder="Team name"
+      reverse={{
+        label: "Team → city",
+        description: "We name the team, you name its city.",
+        promptLabel: "Team",
+        placeholder: "City",
+      }}
+      backHref="/american-sports"
+    />
   );
 }

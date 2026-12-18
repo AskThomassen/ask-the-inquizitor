@@ -1,43 +1,23 @@
-"use client";
-import { useEffect, useState } from "react";
 import Quiz from "../components/quiz";
-import Layout from "../components/layout";
+import data from "./cocktails.json";
 
-interface Cocktail {
-  question: string[];
-  answer: string;
-}
+export const metadata = { title: "Cocktails" };
 
-export default function Cocktails() {
-  const [cocktails, setCocktails] = useState<Cocktail[]>([]);
-
-  useEffect(() => {
-    import("./cocktails.json")
-      .then((data) => {
-        const shuffledCocktails = shuffleArray(data.default);
-        setCocktails(shuffledCocktails);
-      })
-      .catch((error) => console.error("Error loading cocktails:", error));
-  }, []);
-
-  const shuffleArray = (array: Cocktail[]) => {
-    for (let i = array.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [array[i], array[j]] = [array[j], array[i]];
-    }
-    return array;
-  };
-
+export default function Page() {
   return (
-    <Layout>
-      {cocktails.length > 0 && (
-        <Quiz
-          data={cocktails}
-          questionTitle="Ingredients:"
-          inputPlaceholder="Enter cocktail name"
-          quizTitle="Cocktail Quiz"
-        />
-      )}
-    </Layout>
+    <Quiz
+      data={data}
+      quizTitle="Cocktails"
+      intro="Name the cocktail from what goes in it."
+      questionTitle="Ingredients"
+      inputPlaceholder="Name the cocktail"
+      reverse={{
+        label: "Name the ingredients",
+        description: "We name the cocktail, you list what goes in it.",
+        promptLabel: "Cocktail",
+        placeholder: "An ingredient",
+      }}
+      backHref="/"
+    />
   );
 }

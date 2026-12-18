@@ -1,44 +1,19 @@
-"use client";
-import { useEffect, useState } from "react";
-import Layout from "../../components/layout";
 import PictureQuiz from "../../components/image_quiz";
+import data from "./players.json";
 
-interface StadiumQuizData {
-  image: string;
-  answers: string[];
-}
+export const metadata = { title: "Who's that player?" };
 
-export default function Stadiums() {
-  const [stadiums, setStadiums] = useState<StadiumQuizData[]>([]);
-  const imagesFolder = "/images/players_til-w";
-
-  useEffect(() => {
-    import("./players.json")
-      .then((data) => {
-        const shuffledStadiums = shuffleArray(data.default);
-        setStadiums(shuffledStadiums);
-      })
-      .catch((error) => console.error("Error loading stadiums:", error));
-  }, []);
-
-  const shuffleArray = (array: StadiumQuizData[]) => {
-    for (let i = array.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [array[i], array[j]] = [array[j], array[i]];
-    }
-    return array;
-  };
-
+export default function Page() {
   return (
-    <Layout>
-      {stadiums.length > 0 && (
-        <PictureQuiz
-          data={stadiums}
-          imageFolder={imagesFolder}
-          inputPlaceholder="Enter name of player"
-          quizTitle="Football Player Quiz"
-        />
-      )}
-    </Layout>
+    <PictureQuiz
+      data={data}
+      imageFolder="/images/players_til-w"
+      quizTitle="Who's that player?"
+      intro="First name, surname or both."
+      promptLabel="Who is this?"
+      inputPlaceholder="Player name"
+      nameParts
+      backHref="/"
+    />
   );
 }
