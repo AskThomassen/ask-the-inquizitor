@@ -1,43 +1,24 @@
-"use client";
-import { useEffect, useState } from "react";
 import Quiz from "../components/quiz";
-import Layout from "../components/layout";
+import data from "./movies.json";
 
-interface MovieData {
-  question: string[];
-  answer: string;
-}
+export const metadata = { title: "Movies" };
 
-export default function MoviesQuiz() {
-  const [movies, setMovies] = useState<MovieData[]>([]);
-
-  useEffect(() => {
-    import("./movies.json")
-      .then((data) => {
-        const shuffledMovies = shuffleArray(data.default);
-        setMovies(shuffledMovies);
-      })
-      .catch((error) => console.error("Error loading movies:", error));
-  }, []);
-
-  const shuffleArray = (array: MovieData[]) => {
-    for (let i = array.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [array[i], array[j]] = [array[j], array[i]];
-    }
-    return array;
-  };
-
+export default function Page() {
   return (
-    <Layout>
-      {movies.length > 0 && (
-        <Quiz
-          data={movies}
-          questionTitle="Protagonist(s):"
-          inputPlaceholder="Enter movie name"
-          quizTitle="Movie quiz:"
-        />
-      )}
-    </Layout>
+    <Quiz
+      data={data}
+      quizTitle="Movies"
+      intro="Name the film from its main characters."
+      questionTitle="Main characters"
+      inputPlaceholder="Name the film"
+      reverse={{
+        label: "Name the characters",
+        description: "We name the film, you name its main characters.",
+        promptLabel: "Film",
+        placeholder: "A main character",
+        partial: true,
+      }}
+      backHref="/"
+    />
   );
 }

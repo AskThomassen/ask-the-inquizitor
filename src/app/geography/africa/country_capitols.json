@@ -1,214 +1,348 @@
 [
   {
-    "question": ["Algiers"],
+    "question": [
+      "Algiers"
+    ],
     "answer": "Algeria"
   },
   {
-    "question": ["Luanda"],
+    "question": [
+      "Luanda"
+    ],
     "answer": "Angola"
   },
   {
-    "question": ["Porto-Novo"],
+    "question": [
+      "Porto-Novo"
+    ],
     "answer": "Benin"
   },
   {
-    "question": ["Gaborone"],
+    "question": [
+      "Gaborone"
+    ],
     "answer": "Botswana"
   },
   {
-    "question": ["Ouagadougou"],
+    "question": [
+      "Ouagadougou"
+    ],
     "answer": "Burkina Faso"
   },
   {
-    "question": ["Bujumbura"],
+    "question": [
+      "Bujumbura"
+    ],
     "answer": "Burundi"
   },
   {
-    "question": ["Praia"],
-    "answer": "Cape Verde"
+    "question": [
+      "Praia"
+    ],
+    "answer": "Cape Verde",
+    "accept": [
+      "Cabo Verde"
+    ]
   },
   {
-    "question": ["Yaoundé"],
+    "question": [
+      "Yaoundé"
+    ],
     "answer": "Cameroon"
   },
   {
-    "question": ["Bangui"],
-    "answer": "Central African Republic"
+    "question": [
+      "Bangui"
+    ],
+    "answer": "Central African Republic",
+    "accept": [
+      "CAR"
+    ]
   },
   {
-    "question": ["N'Djamena"],
+    "question": [
+      "N'Djamena"
+    ],
     "answer": "Chad"
   },
   {
-    "question": ["Moroni"],
+    "question": [
+      "Moroni"
+    ],
     "answer": "Comoros"
   },
   {
-    "question": ["Brazzaville"],
-    "answer": "Congo"
+    "question": [
+      "Brazzaville"
+    ],
+    "answer": "Congo",
+    "accept": [
+      "Republic of the Congo",
+      "Congo-Brazzaville"
+    ]
   },
   {
-    "question": ["Kinshasa"],
-    "answer": "Democratic Republic of the Congo"
+    "question": [
+      "Kinshasa"
+    ],
+    "answer": "Democratic Republic of the Congo",
+    "accept": [
+      "DR Congo",
+      "DRC",
+      "Congo-Kinshasa"
+    ]
   },
   {
-    "question": ["Djibouti"],
-    "answer": "Djibouti"
-  },
-  {
-    "question": ["Cairo"],
+    "question": [
+      "Cairo"
+    ],
     "answer": "Egypt"
   },
   {
-    "question": ["Malabo"],
+    "question": [
+      "Malabo"
+    ],
     "answer": "Equatorial Guinea"
   },
   {
-    "question": ["Asmara"],
+    "question": [
+      "Asmara"
+    ],
     "answer": "Eritrea"
   },
   {
-    "question": ["Mbabane"],
-    "answer": "Eswatini"
+    "question": [
+      "Mbabane"
+    ],
+    "answer": "Eswatini",
+    "accept": [
+      "Swaziland"
+    ]
   },
   {
-    "question": ["Addis Ababa"],
+    "question": [
+      "Addis Ababa"
+    ],
     "answer": "Ethiopia"
   },
   {
-    "question": ["Libreville"],
+    "question": [
+      "Libreville"
+    ],
     "answer": "Gabon"
   },
   {
-    "question": ["Banjul"],
-    "answer": "Gambia"
+    "question": [
+      "Banjul"
+    ],
+    "answer": "Gambia",
+    "accept": [
+      "The Gambia"
+    ]
   },
   {
-    "question": ["Accra"],
+    "question": [
+      "Accra"
+    ],
     "answer": "Ghana"
   },
   {
-    "question": ["Conakry"],
+    "question": [
+      "Conakry"
+    ],
     "answer": "Guinea"
   },
   {
-    "question": ["Bissau"],
+    "question": [
+      "Bissau"
+    ],
     "answer": "Guinea-Bissau"
   },
   {
-    "question": ["Nairobi"],
+    "question": [
+      "Nairobi"
+    ],
     "answer": "Kenya"
   },
   {
-    "question": ["Maseru"],
+    "question": [
+      "Maseru"
+    ],
     "answer": "Lesotho"
   },
   {
-    "question": ["Monrovia"],
+    "question": [
+      "Monrovia"
+    ],
     "answer": "Liberia"
   },
   {
-    "question": ["Tripoli"],
+    "question": [
+      "Tripoli"
+    ],
     "answer": "Libya"
   },
   {
-    "question": ["Antananarivo"],
+    "question": [
+      "Antananarivo"
+    ],
     "answer": "Madagascar"
   },
   {
-    "question": ["Lilongwe"],
+    "question": [
+      "Lilongwe"
+    ],
     "answer": "Malawi"
   },
   {
-    "question": ["Bamako"],
+    "question": [
+      "Bamako"
+    ],
     "answer": "Mali"
   },
   {
-    "question": ["Nouakchott"],
+    "question": [
+      "Nouakchott"
+    ],
     "answer": "Mauritania"
   },
   {
-    "question": ["Port Louis"],
+    "question": [
+      "Port Louis"
+    ],
     "answer": "Mauritius"
   },
   {
-    "question": ["Rabat"],
+    "question": [
+      "Rabat"
+    ],
     "answer": "Morocco"
   },
   {
-    "question": ["Maputo"],
+    "question": [
+      "Maputo"
+    ],
     "answer": "Mozambique"
   },
   {
-    "question": ["Windhoek"],
+    "question": [
+      "Windhoek"
+    ],
     "answer": "Namibia"
   },
   {
-    "question": ["Niamey"],
+    "question": [
+      "Niamey"
+    ],
     "answer": "Niger"
   },
   {
-    "question": ["Abuja"],
+    "question": [
+      "Abuja"
+    ],
     "answer": "Nigeria"
   },
   {
-    "question": ["Kigali"],
+    "question": [
+      "Kigali"
+    ],
     "answer": "Rwanda"
   },
   {
-    "question": ["Sao Tome"],
-    "answer": "São Tomé and Príncipe"
+    "question": [
+      "Sao Tome"
+    ],
+    "answer": "São Tomé and Príncipe",
+    "accept": [
+      "Sao Tome"
+    ]
   },
   {
-    "question": ["Dakar"],
+    "question": [
+      "Dakar"
+    ],
     "answer": "Senegal"
   },
   {
-    "question": ["Victoria"],
+    "question": [
+      "Victoria"
+    ],
     "answer": "Seychelles"
   },
   {
-    "question": ["Freetown"],
+    "question": [
+      "Freetown"
+    ],
     "answer": "Sierra Leone"
   },
   {
-    "question": ["Mogadishu"],
+    "question": [
+      "Mogadishu"
+    ],
     "answer": "Somalia"
   },
   {
-    "question": ["Pretoria"],
+    "question": [
+      "Pretoria"
+    ],
     "answer": "South Africa"
   },
   {
-    "question": ["Juba"],
+    "question": [
+      "Juba"
+    ],
     "answer": "South Sudan"
   },
   {
-    "question": ["Khartoum"],
+    "question": [
+      "Khartoum"
+    ],
     "answer": "Sudan"
   },
   {
-    "question": ["Dodoma"],
+    "question": [
+      "Dodoma"
+    ],
     "answer": "Tanzania"
   },
   {
-    "question": ["Lomé"],
+    "question": [
+      "Lomé"
+    ],
     "answer": "Togo"
   },
   {
-    "question": ["Tunis"],
+    "question": [
+      "Tunis"
+    ],
     "answer": "Tunisia"
   },
   {
-    "question": ["Kampala"],
+    "question": [
+      "Kampala"
+    ],
     "answer": "Uganda"
   },
   {
-    "question": ["Lusaka"],
+    "question": [
+      "Lusaka"
+    ],
     "answer": "Zambia"
   },
   {
-    "question": ["Harare"],
+    "question": [
+      "Harare"
+    ],
     "answer": "Zimbabwe"
+  },
+  {
+    "question": [
+      "Yamoussoukro"
+    ],
+    "answer": "Ivory Coast",
+    "accept": [
+      "Côte d'Ivoire",
+      "Cote d'Ivoire"
+    ]
   }
 ]

@@ -1,43 +1,23 @@
-  "use client";
-  import { useEffect, useState } from "react";
-  import Quiz from "../components/quiz";
-  import Layout from "../components/layout";
+import Quiz from "../components/quiz";
+import data from "./stadiums.json";
 
-  interface Stadium {
-    question: string[];
-    answer: string;
-  }
+export const metadata = { title: "Football grounds" };
 
-  export default function Stadiums() {
-    const [stadiums, setStadiums] = useState<Stadium[]>([]);
-
-    useEffect(() => {
-      import("./stadiums.json")
-        .then((data) => {
-          const shuffledStadiums = shuffleArray(data.default);
-          setStadiums(shuffledStadiums);
-        })
-        .catch((error) => console.error("Error loading stadiums:", error));
-    }, []);
-
-    const shuffleArray = (array: Stadium[]) => {
-      for (let i = array.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [array[i], array[j]] = [array[j], array[i]];
-      }
-      return array;
-    };
-
-    return (
-      <Layout>
-        {stadiums.length > 0 && (
-          <Quiz
-            data={stadiums}
-            questionTitle="Stadium:"
-            inputPlaceholder="Enter football team"
-            quizTitle="Football Stadium Quiz"
-          />
-        )}
-      </Layout>
-    );
-  }
+export default function Page() {
+  return (
+    <Quiz
+      data={data}
+      quizTitle="Football grounds"
+      intro="We name the stadium, you name the club that plays there."
+      questionTitle="Stadium"
+      inputPlaceholder="Club"
+      reverse={{
+        label: "Club → stadium",
+        description: "We name the club, you name its ground.",
+        promptLabel: "Club",
+        placeholder: "Stadium",
+      }}
+      backHref="/"
+    />
+  );
+}

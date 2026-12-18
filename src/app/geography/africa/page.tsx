@@ -1,43 +1,24 @@
-"use client";
-import { useEffect, useState } from "react";
 import Quiz from "../../components/quiz";
-import Layout from "../../components/layout";
+import data from "./country_capitols.json";
+import { acceptCountryNames } from "@/lib/countries";
 
-interface state {
-  question: string[];
-  answer: string;
-}
+export const metadata = { title: "Capitals of Africa" };
 
-export default function States() {
-  const [states, setstates] = useState<state[]>([]);
-
-  useEffect(() => {
-    import("./country_capitols.json")
-      .then((data) => {
-        const shuffledstates = shuffleArray(data.default);
-        setstates(shuffledstates);
-      })
-      .catch((error) => console.error("Error loading states:", error));
-  }, []);
-
-  const shuffleArray = (array: state[]) => {
-    for (let i = array.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [array[i], array[j]] = [array[j], array[i]];
-    }
-    return array;
-  };
-
+export default function Page() {
   return (
-    <Layout>
-      {states.length > 0 && (
-        <Quiz
-          data={states}
-          questionTitle="Countries-Capitol (Africa):"
-          inputPlaceholder="Enter state capitol name"
-          quizTitle="Capitol of each state quiz:"
-        />
-      )}
-    </Layout>
+    <Quiz
+      data={acceptCountryNames(data)}
+      quizTitle="Capitals of Africa"
+      intro="We give you the capital, you name the country. Norwegian or English names both count."
+      questionTitle="Capital"
+      inputPlaceholder="Country"
+      reverse={{
+        label: "Country → capital",
+        description: "We name the country, you name its capital.",
+        promptLabel: "Country",
+        placeholder: "Capital city",
+      }}
+      backHref="/geography"
+    />
   );
 }

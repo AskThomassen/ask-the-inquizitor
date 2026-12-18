@@ -1,198 +1,284 @@
 [
   {
-    "question": ["Kabul"],
+    "question": [
+      "Kabul"
+    ],
     "answer": "Afghanistan"
   },
   {
-    "question": ["Yerevan"],
+    "question": [
+      "Yerevan"
+    ],
     "answer": "Armenia"
   },
   {
-    "question": ["Baku"],
+    "question": [
+      "Baku"
+    ],
     "answer": "Azerbaijan"
   },
   {
-    "question": ["Manama"],
+    "question": [
+      "Manama"
+    ],
     "answer": "Bahrain"
   },
   {
-    "question": ["Dhaka"],
+    "question": [
+      "Dhaka"
+    ],
     "answer": "Bangladesh"
   },
   {
-    "question": ["Thimphu"],
+    "question": [
+      "Thimphu"
+    ],
     "answer": "Bhutan"
   },
   {
-    "question": ["Bandar Seri Begawan"],
+    "question": [
+      "Bandar Seri Begawan"
+    ],
     "answer": "Brunei"
   },
   {
-    "question": ["Phnom Penh"],
+    "question": [
+      "Phnom Penh"
+    ],
     "answer": "Cambodia"
   },
   {
-    "question": ["Beijing"],
+    "question": [
+      "Beijing"
+    ],
     "answer": "China"
   },
   {
-    "question": ["Nicosia"],
+    "question": [
+      "Nicosia"
+    ],
     "answer": "Cyprus"
   },
   {
-    "question": ["Tbilisi"],
+    "question": [
+      "Tbilisi"
+    ],
     "answer": "Georgia"
   },
   {
-    "question": ["New Delhi"],
+    "question": [
+      "New Delhi"
+    ],
     "answer": "India"
   },
   {
-    "question": ["Jakarta"],
+    "question": [
+      "Jakarta"
+    ],
     "answer": "Indonesia"
   },
   {
-    "question": ["Tehran"],
+    "question": [
+      "Tehran"
+    ],
     "answer": "Iran"
   },
   {
-    "question": ["Baghdad"],
+    "question": [
+      "Baghdad"
+    ],
     "answer": "Iraq"
   },
   {
-    "question": ["Jerusalem"],
+    "question": [
+      "Jerusalem"
+    ],
     "answer": "Israel"
   },
   {
-    "question": ["Tokyo"],
+    "question": [
+      "Tokyo"
+    ],
     "answer": "Japan"
   },
   {
-    "question": ["Amman"],
+    "question": [
+      "Amman"
+    ],
     "answer": "Jordan"
   },
   {
-    "question": ["Nur-Sultan"],
+    "question": [
+      "Astana"
+    ],
     "answer": "Kazakhstan"
   },
   {
-    "question": ["Kuwait City"],
-    "answer": "Kuwait"
-  },
-  {
-    "question": ["Bishkek"],
+    "question": [
+      "Bishkek"
+    ],
     "answer": "Kyrgyzstan"
   },
   {
-    "question": ["Vientiane"],
+    "question": [
+      "Vientiane"
+    ],
     "answer": "Laos"
   },
   {
-    "question": ["Beirut"],
+    "question": [
+      "Beirut"
+    ],
     "answer": "Lebanon"
   },
   {
-    "question": ["Kuala Lumpur"],
+    "question": [
+      "Kuala Lumpur"
+    ],
     "answer": "Malaysia"
   },
   {
-    "question": ["Malé"],
+    "question": [
+      "Malé"
+    ],
     "answer": "Maldives"
   },
   {
-    "question": ["Ulaanbaatar"],
+    "question": [
+      "Ulaanbaatar"
+    ],
     "answer": "Mongolia"
   },
   {
-    "question": ["Naypyidaw"],
+    "question": [
+      "Naypyidaw"
+    ],
     "answer": "Myanmar"
   },
   {
-    "question": ["Kathmandu"],
+    "question": [
+      "Kathmandu"
+    ],
     "answer": "Nepal"
   },
   {
-    "question": ["Pyongyang"],
+    "question": [
+      "Pyongyang"
+    ],
     "answer": "North Korea"
   },
   {
-    "question": ["Muscat"],
+    "question": [
+      "Muscat"
+    ],
     "answer": "Oman"
   },
   {
-    "question": ["Islamabad"],
+    "question": [
+      "Islamabad"
+    ],
     "answer": "Pakistan"
   },
   {
-    "question": ["Ramallah"],
+    "question": [
+      "Ramallah"
+    ],
     "answer": "Palestine"
   },
   {
-    "question": ["Manila"],
+    "question": [
+      "Manila"
+    ],
     "answer": "Philippines"
   },
   {
-    "question": ["Doha"],
+    "question": [
+      "Doha"
+    ],
     "answer": "Qatar"
   },
   {
-    "question": ["Riyadh"],
+    "question": [
+      "Riyadh"
+    ],
     "answer": "Saudi Arabia"
   },
   {
-    "question": ["Singapore"],
-    "answer": "Singapore"
-  },
-  {
-    "question": ["Seoul"],
+    "question": [
+      "Seoul"
+    ],
     "answer": "South Korea"
   },
   {
-    "question": ["Colombo"],
+    "question": [
+      "Colombo"
+    ],
     "answer": "Sri Lanka"
   },
   {
-    "question": ["Damascus"],
+    "question": [
+      "Damascus"
+    ],
     "answer": "Syria"
   },
   {
-    "question": ["Taipei"],
+    "question": [
+      "Taipei"
+    ],
     "answer": "Taiwan"
   },
   {
-    "question": ["Dushanbe"],
+    "question": [
+      "Dushanbe"
+    ],
     "answer": "Tajikistan"
   },
   {
-    "question": ["Bangkok"],
+    "question": [
+      "Bangkok"
+    ],
     "answer": "Thailand"
   },
   {
-    "question": ["Dili"],
+    "question": [
+      "Dili"
+    ],
     "answer": "Timor-Leste"
   },
   {
-    "question": ["Ankara"],
+    "question": [
+      "Ankara"
+    ],
     "answer": "Turkey"
   },
   {
-    "question": ["Ashgabat"],
+    "question": [
+      "Ashgabat"
+    ],
     "answer": "Turkmenistan"
   },
   {
-    "question": ["Abu Dhabi"],
+    "question": [
+      "Abu Dhabi"
+    ],
     "answer": "United Arab Emirates"
   },
   {
-    "question": ["Tashkent"],
+    "question": [
+      "Tashkent"
+    ],
     "answer": "Uzbekistan"
   },
   {
-    "question": ["Hanoi"],
+    "question": [
+      "Hanoi"
+    ],
     "answer": "Vietnam"
   },
   {
-    "question": ["Sana'a"],
+    "question": [
+      "Sana'a"
+    ],
     "answer": "Yemen"
   }
 ]

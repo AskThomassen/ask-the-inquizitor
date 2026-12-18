@@ -1,111 +1,177 @@
 [
-    {
-      "question": ["Link"],
-      "answer": "The Legend of Zelda"
-    },
-    {
-      "question": ["Gordon Freeman"],
-      "answer": "Half-Life"
-    },
-    {
-      "question": ["Master Chief"],
-      "answer": "Halo"
-    },
-    {
-      "question": ["Lara Croft"],
-      "answer": "Tomb Raider"
-    },
-    {
-      "question": ["Geralt of Rivia"],
-      "answer": "The Witcher"
-    },
-    {
-      "question": ["Joel", "Ellie"],
-      "answer": "The Last of Us"
-    },
-    {
-      "question": ["Kratos"],
-      "answer": "God of War"
-    },
-    {
-      "question": ["Samus Aran"],
-      "answer": "Metroid"
-    },
-    {
-      "question": ["Doom Slayer"],
-      "answer": "DOOM"
-    },
-    {
-      "question": ["Solid Snake"],
-      "answer": "Metal Gear Solid"
-    },
-    {
-      "question": ["Nathan Drake"],
-      "answer": "Uncharted"
-    },
-    {
-      "question": ["Jill Valentine"],
-      "answer": "Resident Evil"
-    },
-    {
-      "question": ["John Marston"],
-      "answer": "Red Dead Redemption"
-    },
-    {
-      "question": ["Commander Shepard"],
-      "answer": "Mass Effect"
-    },
-    {
-      "question": ["Aloy"],
-      "answer": "Horizon Zero Dawn"
-    },
-    {
-      "question": ["Arthur Dent"],
-      "answer": "Hitchhiker's Guide to the Galaxy"
-    },
-    {
-      "question": ["Sam Porter Bridges"],
-      "answer": "Death Stranding"
-    },
-    {
-      "question": ["Corvo Attano"],
-      "answer": "Dishonored"
-    },
-    {
-      "question": ["BJ Blazkowicz"],
-      "answer": "Wolfenstein"
-    },
-    {
-      "question": ["Ryu"],
-      "answer": "Street Fighter"
-    },
-    {
-      "question": ["Trevor", "Michael", "Franklin"],
-      "answer": "Grand Theft Auto"
-    },
-    {
-      "question": ["Marcus Fenix"],
-      "answer": "Gears of War"
-    },
-    {
-      "question": ["Clementine"],
-      "answer": "The Walking Dead"
-    },
-    {
-      "question": ["Sora"],
-      "answer": "Kingdom Hearts"
-    },
-    {
-      "question": ["Max Caulfield"],
-      "answer": "Life is Strange"
-    },
-    {
-      "question": ["Jin Sakai"],
-      "answer": "Ghost of Tsushima"
-    },
-    {
-      "question": ["Agent 47"],
-      "answer": "Hitman"
-    }
-  ]
-  
+  {
+    "question": [
+      "Link"
+    ],
+    "answer": "The Legend of Zelda",
+    "accept": [
+      "Zelda"
+    ]
+  },
+  {
+    "question": [
+      "Gordon Freeman"
+    ],
+    "answer": "Half-Life",
+    "accept": []
+  },
+  {
+    "question": [
+      "Master Chief"
+    ],
+    "answer": "Halo"
+  },
+  {
+    "question": [
+      "Lara Croft"
+    ],
+    "answer": "Tomb Raider"
+  },
+  {
+    "question": [
+      "Geralt of Rivia"
+    ],
+    "answer": "The Witcher"
+  },
+  {
+    "question": [
+      "Joel",
+      "Ellie"
+    ],
+    "answer": "The Last of Us"
+  },
+  {
+    "question": [
+      "Kratos"
+    ],
+    "answer": "God of War"
+  },
+  {
+    "question": [
+      "Samus Aran"
+    ],
+    "answer": "Metroid"
+  },
+  {
+    "question": [
+      "Solid Snake"
+    ],
+    "answer": "Metal Gear Solid",
+    "accept": [
+      "Metal Gear"
+    ]
+  },
+  {
+    "question": [
+      "Nathan Drake"
+    ],
+    "answer": "Uncharted"
+  },
+  {
+    "question": [
+      "Jill Valentine"
+    ],
+    "answer": "Resident Evil"
+  },
+  {
+    "question": [
+      "John Marston"
+    ],
+    "answer": "Red Dead Redemption",
+    "accept": [
+      "Red Dead"
+    ]
+  },
+  {
+    "question": [
+      "Commander Shepard"
+    ],
+    "answer": "Mass Effect"
+  },
+  {
+    "question": [
+      "Aloy"
+    ],
+    "answer": "Horizon Zero Dawn"
+  },
+  {
+    "question": [
+      "Sam Porter Bridges"
+    ],
+    "answer": "Death Stranding"
+  },
+  {
+    "question": [
+      "Corvo Attano"
+    ],
+    "answer": "Dishonored"
+  },
+  {
+    "question": [
+      "BJ Blazkowicz"
+    ],
+    "answer": "Wolfenstein"
+  },
+  {
+    "question": [
+      "Ryu"
+    ],
+    "answer": "Street Fighter"
+  },
+  {
+    "question": [
+      "Trevor",
+      "Michael",
+      "Franklin"
+    ],
+    "answer": "Grand Theft Auto",
+    "accept": [
+      "GTA",
+      "GTA V",
+      "GTA 5",
+      "Grand Theft Auto V"
+    ]
+  },
+  {
+    "question": [
+      "Marcus Fenix"
+    ],
+    "answer": "Gears of War",
+    "accept": [
+      "Gears"
+    ]
+  },
+  {
+    "question": [
+      "Clementine"
+    ],
+    "answer": "The Walking Dead",
+    "accept": [
+      "Walking Dead"
+    ]
+  },
+  {
+    "question": [
+      "Sora"
+    ],
+    "answer": "Kingdom Hearts"
+  },
+  {
+    "question": [
+      "Max Caulfield"
+    ],
+    "answer": "Life is Strange"
+  },
+  {
+    "question": [
+      "Jin Sakai"
+    ],
+    "answer": "Ghost of Tsushima"
+  },
+  {
+    "question": [
+      "Agent 47"
+    ],
+    "answer": "Hitman"
+  }
+]

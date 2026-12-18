@@ -1,114 +1,262 @@
 [
   {
     "image": "manchester_united.jpeg",
-    "answers": ["Old Trafford", "Manchester United"]
+    "answers": [
+      "Old Trafford",
+      "Manchester United"
+    ],
+    "accept": [
+      "Man United",
+      "Man Utd"
+    ]
   },
   {
     "image": "liverpool.jpeg",
-    "answers": ["Anfield", "Liverpool"]
+    "answers": [
+      "Anfield",
+      "Liverpool"
+    ]
   },
   {
     "image": "manchester_city.jpg",
-    "answers": ["Etihad Stadium", "Manchester City"]
+    "answers": [
+      "Etihad Stadium",
+      "Manchester City"
+    ],
+    "accept": [
+      "Man City"
+    ]
   },
   {
     "image": "arsenal.jpeg",
-    "answers": ["Emirates Stadium", "Arsenal"]
+    "answers": [
+      "Emirates Stadium",
+      "Arsenal"
+    ]
   },
   {
     "image": "chelsea.jpg",
-    "answers": ["Stamford Bridge", "Chelsea"]
+    "answers": [
+      "Stamford Bridge",
+      "Chelsea"
+    ]
   },
   {
     "image": "tottenham.jpeg",
-    "answers": ["Tottenham Hotspur Stadium", "Tottenham"]
+    "answers": [
+      "Tottenham Hotspur Stadium",
+      "Tottenham"
+    ],
+    "accept": [
+      "Tottenham Hotspur",
+      "Spurs"
+    ]
   },
   {
     "image": "newcastle.jpg",
-    "answers": ["St James' Park", "Newcastle"]
+    "answers": [
+      "St James' Park",
+      "Newcastle"
+    ],
+    "accept": [
+      "Newcastle United"
+    ]
   },
   {
     "image": "aston_villa.jpg",
-    "answers": ["Villa Park", "Aston Villa"]
+    "answers": [
+      "Villa Park",
+      "Aston Villa"
+    ],
+    "accept": [
+      "Villa"
+    ]
   },
   {
     "image": "everton.jpg",
-    "answers": ["Goodison Park", "Everton"]
+    "answers": [
+      "Goodison Park",
+      "Everton"
+    ]
   },
   {
     "image": "leeds.jpg",
-    "answers": ["Elland Road", "Leeds"]
+    "answers": [
+      "Elland Road",
+      "Leeds"
+    ],
+    "accept": [
+      "Leeds United"
+    ]
   },
   {
     "image": "west_ham.jpeg",
-    "answers": ["London Stadium", "West Ham"]
+    "answers": [
+      "London Stadium",
+      "West Ham"
+    ],
+    "accept": [
+      "West Ham United"
+    ]
   },
   {
     "image": "leicester.webp",
-    "answers": ["King Power Stadium", "Leicester"]
+    "answers": [
+      "King Power Stadium",
+      "Leicester"
+    ],
+    "accept": [
+      "Leicester City"
+    ]
   },
   {
     "image": "crystal_palace.jpeg",
-    "answers": ["Selhurst Park", "Crystal Palace"]
+    "answers": [
+      "Selhurst Park",
+      "Crystal Palace"
+    ],
+    "accept": [
+      "Palace"
+    ]
   },
   {
     "image": "wolves.jpeg",
-    "answers": ["Molineux Stadium", "Wolves"]
+    "answers": [
+      "Molineux Stadium",
+      "Wolves"
+    ],
+    "accept": [
+      "Wolverhampton",
+      "Wolverhampton Wanderers"
+    ]
   },
   {
     "image": "brighton.jpeg",
-    "answers": ["Amex Stadium", "Brighton"]
+    "answers": [
+      "Amex Stadium",
+      "Brighton"
+    ],
+    "accept": [
+      "Brighton & Hove Albion",
+      "Brighton and Hove Albion"
+    ]
   },
   {
     "image": "brentford.jpeg",
-    "answers": ["Brentford Community Stadium", "Brentford"]
+    "answers": [
+      "Brentford Community Stadium",
+      "Brentford"
+    ]
   },
   {
     "image": "fulham.jpeg",
-    "answers": ["Craven Cottage", "Fulham"]
+    "answers": [
+      "Craven Cottage",
+      "Fulham"
+    ]
   },
   {
     "image": "burnley.jpeg",
-    "answers": ["Turf Moor", "Burnley"]
+    "answers": [
+      "Turf Moor",
+      "Burnley"
+    ]
   },
   {
     "image": "sheffield_united.jpeg",
-    "answers": ["Bramall Lane", "Sheffield United"]
+    "answers": [
+      "Bramall Lane",
+      "Sheffield United"
+    ],
+    "accept": [
+      "Sheff Utd",
+      "Blades"
+    ]
   },
   {
     "image": "luton_town.jpeg",
-    "answers": ["Kenilworth Road", "Luton Town"]
+    "answers": [
+      "Kenilworth Road",
+      "Luton Town"
+    ],
+    "accept": [
+      "Luton"
+    ]
   },
   {
     "image": "sheffield_wednesday.jpeg",
-    "answers": ["Hillsborough", "Sheffield Wednesday"]
+    "answers": [
+      "Hillsborough",
+      "Sheffield Wednesday"
+    ],
+    "accept": [
+      "Sheff Wed",
+      "Owls"
+    ]
   },
   {
     "image": "nottingham_forest.jpeg",
-    "answers": ["City Ground", "Nottingham Forest"]
+    "answers": [
+      "City Ground",
+      "Nottingham Forest"
+    ],
+    "accept": [
+      "Forest",
+      "Nottm Forest"
+    ]
   },
   {
     "image": "blackburn_rovers.jpeg",
-    "answers": ["Ewood Park", "Blackburn"]
+    "answers": [
+      "Ewood Park",
+      "Blackburn"
+    ],
+    "accept": [
+      "Blackburn Rovers"
+    ]
   },
   {
     "image": "sunderland.jpg",
-    "answers": ["Stadium of Light", "Sunderland"]
+    "answers": [
+      "Stadium of Light",
+      "Sunderland"
+    ]
   },
   {
     "image": "ipswhich.jpg",
-    "answers": ["Portman Road", "Ipswich Town"]
+    "answers": [
+      "Portman Road",
+      "Ipswich Town"
+    ],
+    "accept": [
+      "Ipswich"
+    ]
   },
   {
     "image": "middlesbrough.jpeg",
-    "answers": ["Riverside Stadium", "Middlesbrough"]
+    "answers": [
+      "Riverside Stadium",
+      "Middlesbrough"
+    ]
   },
   {
     "image": "derby_county.jpeg",
-    "answers": ["Pride Park", "Derby County"]
+    "answers": [
+      "Pride Park",
+      "Derby County"
+    ],
+    "accept": [
+      "Derby"
+    ]
   },
   {
     "image": "queens_park_rangers.jpg",
-    "answers": ["Loftus Road", "Queens Park Rangers"]
+    "answers": [
+      "Loftus Road",
+      "Queens Park Rangers"
+    ],
+    "accept": [
+      "QPR"
+    ]
   }
 ]

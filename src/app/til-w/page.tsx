@@ -1,43 +1,17 @@
-"use client";
-import { useEffect, useState } from "react";
 import Quiz from "../components/quiz";
-import Layout from "../components/layout";
+import data from "./players.json";
 
-interface GameData {
-  question: string[];
-  answer: string;
-}
+export const metadata = { title: "Til-W shirt numbers" };
 
-export default function VideoGamesQuiz() {
-  const [games, setGames] = useState<GameData[]>([]);
-
-  useEffect(() => {
-    import("./players.json")
-      .then((data) => {
-        const shuffledGames = shuffleArray(data.default);
-        setGames(shuffledGames);
-      })
-      .catch((error) => console.error("Error loading games:", error));
-  }, []);
-
-  const shuffleArray = (array: GameData[]) => {
-    for (let i = array.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [array[i], array[j]] = [array[j], array[i]];
-    }
-    return array;
-  };
-
+export default function Page() {
   return (
-    <Layout>
-      {games.length > 0 && (
-        <Quiz
-          data={games}
-          questionTitle="Player:"
-          inputPlaceholder="Number"
-          quizTitle="Player Number Quiz"
-        />
-      )}
-    </Layout>
+    <Quiz
+      data={data}
+      quizTitle="Til-W shirt numbers"
+      intro="We name the player, you give her shirt number."
+      questionTitle="Player"
+      inputPlaceholder="Shirt number"
+      backHref="/"
+    />
   );
 }
