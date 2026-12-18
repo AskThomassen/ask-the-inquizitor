@@ -16,6 +16,7 @@ export default function Page() {
         description: "We name the film, you name its main characters.",
         promptLabel: "Film",
         placeholder: "A main character",
+        partial: true,
       }}
       backHref="/"
     />

@@ -16,6 +16,7 @@ export default function Page() {
         description: "We name the cocktail, you list what goes in it.",
         promptLabel: "Cocktail",
         placeholder: "An ingredient",
+        partial: true,
       }}
       backHref="/"
     />

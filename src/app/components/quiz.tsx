@@ -17,7 +17,14 @@ interface QuizProps {
   questionTitle: string;
   inputPlaceholder: string;
   /** Offer the reverse format: show the answer, name the clues. */
-  reverse?: { label: string; description: string; promptLabel: string; placeholder: string };
+  reverse?: {
+    label: string;
+    description: string;
+    promptLabel: string;
+    placeholder: string;
+    /** Accept part of a clue, e.g. "Skywalker" for "Luke Skywalker". */
+    partial?: boolean;
+  };
   backHref?: string;
 }
 
@@ -54,12 +61,17 @@ export default function Quiz({
       description: reverse.description,
       promptLabel: reverse.promptLabel,
       placeholder: reverse.placeholder,
-      items: data.map((d) => ({
-        prompt: [d.answer],
-        answers: d.question,
-        display: d.question.join(", "),
-        multi: true,
-      })),
+      items: data.map((d) => {
+        const clues = d.question.map((q) => q.replace(/\s*\([^)]*\)/g, ""));
+        return {
+          prompt: [d.answer],
+          answers: clues,
+          display: clues.join(", "),
+          // A single clue is an ordinary question; several must all be named.
+          multi: clues.length > 1,
+          partial: reverse.partial,
+        };
+      }),
     });
   }
 

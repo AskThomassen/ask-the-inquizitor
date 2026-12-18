@@ -5,6 +5,8 @@ import QuizEngine from "./QuizEngine";
 export interface PictureData {
   image: string;
   answers: string[];
+  /** Other answers that also count, e.g. "Spurs". */
+  accept?: string[];
 }
 
 interface PictureQuizProps {
@@ -34,7 +36,7 @@ export default function PictureQuiz({
     return {
       prompt: [],
       image: `${imageFolder}/${encodeURIComponent(d.image)}`,
-      answers: unique,
+      answers: [...unique, ...(d.accept ?? [])],
       display: unique.join(nameParts ? " " : " / "),
     };
   });

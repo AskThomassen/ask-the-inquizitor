@@ -74,6 +74,15 @@ export function allowance(length: number): number {
   return 3;
 }
 
+// Words that can be left off a venue's name: "Etihad" for "Etihad Stadium".
+const FILLER = new Set(["stadium", "fc", "afc", "arena"]);
+
+// Words too generic to identify an item on their own: "juice" is not "Lime juice".
+const GENERIC = new Set([
+  "the", "of", "and", "a", "an", "de", "la", "le", "van", "von", "mr", "mrs", "ms", "dr", "jr", "sr", "sir",
+  "juice", "water", "syrup", "sauce", "cream", "soda", "liqueur", "bitters", "white", "red", "sweet",
+]);
+
 /** The normalised forms an answer is accepted in. */
 export function answerForms(answer: string): string[] {
   const forms = new Set<string>();
@@ -83,8 +92,31 @@ export function answerForms(answer: string): string[] {
     if (!n) continue;
     forms.add(n);
     forms.add(stripLeadingThe(n));
+    const unfilled = n.split(" ").filter((w) => !FILLER.has(w)).join(" ");
+    if (unfilled) forms.add(stripLeadingThe(unfilled));
   }
   return Array.from(forms);
+}
+
+/**
+ * Distinctive parts of a multi-word answer: "Skywalker" or "Luke" for
+ * "Luke Skywalker", "Lime" for "Lime juice". Generic words never count alone.
+ */
+export function partForms(answer: string): string[] {
+  const words = normalize(answer.replace(/\s*\([^)]*\)/g, "")).split(" ").filter(Boolean);
+  if (words.length < 2) return [];
+  const parts = new Set<string>();
+  for (let i = 0; i < words.length; i++) {
+    for (let j = i + 1; j <= words.length; j++) {
+      if (j - i === words.length) continue;
+      const slice = words.slice(i, j);
+      if (slice.every((w) => GENERIC.has(w))) continue;
+      if (GENERIC.has(slice[0]) || GENERIC.has(slice[slice.length - 1])) continue;
+      const part = slice.join(" ");
+      if (compact(part).length >= 3) parts.add(part);
+    }
+  }
+  return Array.from(parts);
 }
 
 /** The forms a guess is tried in: as typed, without "the", and without words from the question. */
@@ -118,19 +150,22 @@ export interface MarkOptions {
   prompt?: string[];
   /** Every answer in the quiz. A guess nearer one of these than the right answer is wrong. */
   pool?: string[];
+  /** Also accept a distinctive part of the answer (see `partForms`). */
+  partial?: boolean;
 }
 
 export function markAnswer(
   guess: string,
   accepted: string[],
-  { prompt = [], pool = [] }: MarkOptions = {}
+  { prompt = [], pool = [], partial = false }: MarkOptions = {}
 ): MarkResult {
   const guesses = guessForms(guess, prompt);
   if (!guesses.length) return { verdict: "wrong", matched: null };
 
   let best: { d: number; answer: string; guess: string } | null = null;
   for (const answer of accepted) {
-    for (const form of answerForms(answer)) {
+    const forms = answerForms(answer).concat(partial ? partForms(answer) : []);
+    for (const form of forms) {
       for (const g of guesses) {
         const d = distance(g, form);
         if (d === null) continue;

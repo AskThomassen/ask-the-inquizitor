@@ -16,6 +16,7 @@ export default function Page() {
         description: "We name the game, you name its hero.",
         promptLabel: "Game",
         placeholder: "The hero",
+        partial: true,
       }}
       backHref="/"
     />

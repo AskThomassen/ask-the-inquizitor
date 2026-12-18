@@ -1,194 +1,266 @@
 [
   {
-    "question": ["Tirana"],
+    "question": [
+      "Tirana"
+    ],
     "answer": "Albania"
   },
   {
-    "question": ["Wien"],
+    "question": [
+      "Wien"
+    ],
     "answer": "Østerrike"
   },
   {
-    "question": ["Baku"],
+    "question": [
+      "Baku"
+    ],
     "answer": "Aserbajdsjan"
   },
   {
-    "question": ["Minsk"],
+    "question": [
+      "Minsk"
+    ],
     "answer": "Hviterussland"
   },
   {
-    "question": ["Brussel"],
+    "question": [
+      "Brussel"
+    ],
     "answer": "Belgia"
   },
   {
-    "question": ["Sarajevo"],
+    "question": [
+      "Sarajevo"
+    ],
     "answer": "Bosnia og Hercegovina"
   },
   {
-    "question": ["Sofia"],
+    "question": [
+      "Sofia"
+    ],
     "answer": "Bulgaria"
   },
   {
-    "question": ["Zagreb"],
+    "question": [
+      "Zagreb"
+    ],
     "answer": "Kroatia"
   },
   {
-    "question": ["Nikosia"],
+    "question": [
+      "Nikosia"
+    ],
     "answer": "Kypros"
   },
   {
-    "question": ["Praha"],
+    "question": [
+      "Praha"
+    ],
     "answer": "Tsjekkia"
   },
   {
-    "question": ["København"],
+    "question": [
+      "København"
+    ],
     "answer": "Danmark"
   },
   {
-    "question": ["Tallinn"],
+    "question": [
+      "Tallinn"
+    ],
     "answer": "Estland"
   },
   {
-    "question": ["Helsingfors"],
+    "question": [
+      "Helsingfors"
+    ],
     "answer": "Finland"
   },
   {
-    "question": ["Paris"],
+    "question": [
+      "Paris"
+    ],
     "answer": "Frankrike"
   },
   {
-    "question": ["Tbilisi"],
+    "question": [
+      "Tbilisi"
+    ],
     "answer": "Georgia"
   },
   {
-    "question": ["Berlin"],
+    "question": [
+      "Berlin"
+    ],
     "answer": "Tyskland"
   },
   {
-    "question": ["Athen"],
+    "question": [
+      "Athen"
+    ],
     "answer": "Hellas"
   },
   {
-    "question": ["Budapest"],
+    "question": [
+      "Budapest"
+    ],
     "answer": "Ungarn"
   },
   {
-    "question": ["Reykjavik"],
+    "question": [
+      "Reykjavik"
+    ],
     "answer": "Island"
   },
   {
-    "question": ["Dublin"],
+    "question": [
+      "Dublin"
+    ],
     "answer": "Irland"
   },
   {
-    "question": ["Roma"],
+    "question": [
+      "Roma"
+    ],
     "answer": "Italia"
   },
   {
-    "question": ["Astana"],
+    "question": [
+      "Astana"
+    ],
     "answer": "Kasakhstan"
   },
   {
-    "question": ["Riga"],
+    "question": [
+      "Riga"
+    ],
     "answer": "Latvia"
   },
   {
-    "question": ["Vaduz"],
+    "question": [
+      "Vaduz"
+    ],
     "answer": "Liechtenstein"
   },
   {
-    "question": ["Vilnius"],
+    "question": [
+      "Vilnius"
+    ],
     "answer": "Litauen"
   },
   {
-    "question": ["Luxembourg"],
-    "answer": "Luxembourg"
-  },
-  {
-    "question": ["Valletta"],
+    "question": [
+      "Valletta"
+    ],
     "answer": "Malta"
   },
   {
-    "question": ["Chisinau"],
+    "question": [
+      "Chisinau"
+    ],
     "answer": "Moldova"
   },
   {
-    "question": ["Monaco"],
-    "answer": "Monaco"
-  },
-  {
-    "question": ["Podgorica"],
+    "question": [
+      "Podgorica"
+    ],
     "answer": "Montenegro"
   },
   {
-    "question": ["Amsterdam"],
+    "question": [
+      "Amsterdam"
+    ],
     "answer": "Nederland"
   },
   {
-    "question": ["Skopje"],
+    "question": [
+      "Skopje"
+    ],
     "answer": "Nord-Makedonia"
   },
   {
-    "question": ["Oslo"],
+    "question": [
+      "Oslo"
+    ],
     "answer": "Norge"
   },
   {
-    "question": ["Warszawa"],
+    "question": [
+      "Warszawa"
+    ],
     "answer": "Polen"
   },
   {
-    "question": ["Lisboa"],
+    "question": [
+      "Lisboa"
+    ],
     "answer": "Portugal"
   },
   {
-    "question": ["Bucuresti"],
+    "question": [
+      "Bucuresti"
+    ],
     "answer": "Romania"
   },
   {
-    "question": ["Moskva"],
+    "question": [
+      "Moskva"
+    ],
     "answer": "Russland"
   },
   {
-    "question": ["San Marino"],
-    "answer": "San Marino"
-  },
-  {
-    "question": ["Beograd"],
+    "question": [
+      "Beograd"
+    ],
     "answer": "Serbia"
   },
   {
-    "question": ["Bratislava"],
+    "question": [
+      "Bratislava"
+    ],
     "answer": "Slovakia"
   },
   {
-    "question": ["Ljubljana"],
+    "question": [
+      "Ljubljana"
+    ],
     "answer": "Slovenia"
   },
   {
-    "question": ["Madrid"],
+    "question": [
+      "Madrid"
+    ],
     "answer": "Spania"
   },
   {
-    "question": ["Stockholm"],
+    "question": [
+      "Stockholm"
+    ],
     "answer": "Sverige"
   },
   {
-    "question": ["Bern"],
+    "question": [
+      "Bern"
+    ],
     "answer": "Sveits"
   },
   {
-    "question": ["Ankara"],
+    "question": [
+      "Ankara"
+    ],
     "answer": "Tyrkia"
   },
   {
-    "question": ["Kyiv"],
+    "question": [
+      "Kyiv"
+    ],
     "answer": "Ukraina"
   },
   {
-    "question": ["London"],
+    "question": [
+      "London"
+    ],
     "answer": "Storbritannia"
-  },
-  {
-    "question": ["Vatikanstaten"],
-    "answer": "Vatikanstaten"
   }
 ]

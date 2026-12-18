@@ -1,115 +1,234 @@
 [
-    {
-      "question": ["Old Trafford"],
-      "answer": "Manchester United"
-    },
-    {
-      "question": ["Anfield"],
-      "answer": "Liverpool"
-    },
-    {
-      "question": ["Etihad Stadium"],
-      "answer": "Manchester City"
-    },
-    {
-      "question": ["Emirates Stadium"],
-      "answer": "Arsenal"
-    },
-    {
-      "question": ["Stamford Bridge"],
-      "answer": "Chelsea"
-    },
-    {
-      "question": ["Tottenham Hotspur Stadium"],
-      "answer": "Tottenham"
-    },
-    {
-      "question": ["St James' Park"],
-      "answer": "Newcastle"
-    },
-    {
-      "question": ["Villa Park"],
-      "answer": "Aston Villa"
-    },
-    {
-      "question": ["Goodison Park"],
-      "answer": "Everton"
-    },
-    {
-      "question": ["Elland Road"],
-      "answer": "Leeds"
-    },
-    {
-      "question": ["London Stadium"],
-      "answer": "West Ham"
-    },
-    {
-      "question": ["King Power Stadium"],
-      "answer": "Leicester"
-    },
-    {
-      "question": ["Selhurst Park"],
-      "answer": "Crystal Palace"
-    },
-    {
-      "question": ["Molineux Stadium"],
-      "answer": "Wolves"
-    },
-    {
-      "question": ["Amex Stadium"],
-      "answer": "Brighton"
-    },
-    {
-      "question": ["Brentford Community Stadium"],
-      "answer": "Brentford"
-    },
-    {
-      "question": ["Craven Cottage"],
-      "answer": "Fulham"
-    },
-    {
-      "question": ["Turf Moor"],
-      "answer": "Burnley"
-    },
-    {
-      "question": ["Bramall Lane"],
-      "answer": "Sheffield United"
-    },
-    {
-      "question": ["Kenilworth Road"],
-      "answer": "Luton Town"
-    },
-    {
-        "question": ["Hillsborough"],
-        "answer": "Sheffield Wednesday"
-      },
-      {
-        "question": ["City Ground"],
-        "answer": "Nottingham Forest"
-      },
-      {
-        "question": ["Ewood Park"],
-        "answer": "Blackburn"
-      },
-      {
-        "question": ["Stadium of Light"],
-        "answer": "Sunderland"
-      },
-      {
-        "question": ["Portman Road"],
-        "answer": "Ipswich Town"
-      },
-      {
-        "question": ["Riverside Stadium"],
-        "answer": "Middlesbrough"
-      },
-      {
-        "question": ["Pride Park"],
-        "answer": "Derby County"
-        },
-        {
-            "question": ["Loftus Road"],
-            "answer": "Queens Park Rangers"
-        }
-  ]
-  
+  {
+    "question": [
+      "Old Trafford"
+    ],
+    "answer": "Manchester United",
+    "accept": [
+      "Man United",
+      "Man Utd"
+    ]
+  },
+  {
+    "question": [
+      "Anfield"
+    ],
+    "answer": "Liverpool"
+  },
+  {
+    "question": [
+      "Etihad Stadium"
+    ],
+    "answer": "Manchester City",
+    "accept": [
+      "Man City"
+    ]
+  },
+  {
+    "question": [
+      "Emirates Stadium"
+    ],
+    "answer": "Arsenal"
+  },
+  {
+    "question": [
+      "Stamford Bridge"
+    ],
+    "answer": "Chelsea"
+  },
+  {
+    "question": [
+      "White Hart Lane (old ground)"
+    ],
+    "answer": "Tottenham",
+    "accept": [
+      "Tottenham Hotspur",
+      "Spurs"
+    ]
+  },
+  {
+    "question": [
+      "St James' Park"
+    ],
+    "answer": "Newcastle",
+    "accept": [
+      "Newcastle United"
+    ]
+  },
+  {
+    "question": [
+      "Villa Park"
+    ],
+    "answer": "Aston Villa",
+    "accept": [
+      "Villa"
+    ]
+  },
+  {
+    "question": [
+      "Goodison Park"
+    ],
+    "answer": "Everton"
+  },
+  {
+    "question": [
+      "Elland Road"
+    ],
+    "answer": "Leeds",
+    "accept": [
+      "Leeds United"
+    ]
+  },
+  {
+    "question": [
+      "London Stadium"
+    ],
+    "answer": "West Ham",
+    "accept": [
+      "West Ham United"
+    ]
+  },
+  {
+    "question": [
+      "King Power Stadium"
+    ],
+    "answer": "Leicester",
+    "accept": [
+      "Leicester City"
+    ]
+  },
+  {
+    "question": [
+      "Selhurst Park"
+    ],
+    "answer": "Crystal Palace",
+    "accept": [
+      "Palace"
+    ]
+  },
+  {
+    "question": [
+      "Molineux Stadium"
+    ],
+    "answer": "Wolves",
+    "accept": [
+      "Wolverhampton",
+      "Wolverhampton Wanderers"
+    ]
+  },
+  {
+    "question": [
+      "Amex Stadium"
+    ],
+    "answer": "Brighton",
+    "accept": [
+      "Brighton & Hove Albion",
+      "Brighton and Hove Albion"
+    ]
+  },
+  {
+    "question": [
+      "Gtech Community Stadium"
+    ],
+    "answer": "Brentford"
+  },
+  {
+    "question": [
+      "Craven Cottage"
+    ],
+    "answer": "Fulham"
+  },
+  {
+    "question": [
+      "Turf Moor"
+    ],
+    "answer": "Burnley"
+  },
+  {
+    "question": [
+      "Bramall Lane"
+    ],
+    "answer": "Sheffield United",
+    "accept": [
+      "Sheff Utd",
+      "Blades"
+    ]
+  },
+  {
+    "question": [
+      "Kenilworth Road"
+    ],
+    "answer": "Luton Town",
+    "accept": [
+      "Luton"
+    ]
+  },
+  {
+    "question": [
+      "Hillsborough"
+    ],
+    "answer": "Sheffield Wednesday",
+    "accept": [
+      "Sheff Wed",
+      "Owls"
+    ]
+  },
+  {
+    "question": [
+      "City Ground"
+    ],
+    "answer": "Nottingham Forest",
+    "accept": [
+      "Forest",
+      "Nottm Forest"
+    ]
+  },
+  {
+    "question": [
+      "Ewood Park"
+    ],
+    "answer": "Blackburn",
+    "accept": [
+      "Blackburn Rovers"
+    ]
+  },
+  {
+    "question": [
+      "Stadium of Light"
+    ],
+    "answer": "Sunderland"
+  },
+  {
+    "question": [
+      "Portman Road"
+    ],
+    "answer": "Ipswich Town",
+    "accept": [
+      "Ipswich"
+    ]
+  },
+  {
+    "question": [
+      "Riverside Stadium"
+    ],
+    "answer": "Middlesbrough"
+  },
+  {
+    "question": [
+      "Pride Park"
+    ],
+    "answer": "Derby County",
+    "accept": [
+      "Derby"
+    ]
+  },
+  {
+    "question": [
+      "Loftus Road"
+    ],
+    "answer": "Queens Park Rangers",
+    "accept": [
+      "QPR"
+    ]
+  }
+]

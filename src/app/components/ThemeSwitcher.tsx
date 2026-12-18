@@ -26,16 +26,16 @@ export default function ThemeSwitcher() {
   };
 
   return (
-    <div className="flex items-center gap-1" role="radiogroup" aria-label="Theme">
+    <div className="flex items-center gap-1" role="group" aria-label="Theme">
       {THEMES.map((t) => (
         <button
           key={t.key}
-          role="radio"
-          aria-checked={theme === t.key}
+          type="button"
+          aria-pressed={theme === t.key}
           title={t.name}
           onClick={() => choose(t.key)}
-          className={`flex items-center gap-2 rounded px-2 py-1.5 text-xs font-semibold uppercase tracking-wider transition-opacity ${
-            theme === t.key ? "opacity-100 ring-1 ring-current" : "opacity-60 hover:opacity-100"
+          className={`flex items-center gap-2 rounded border px-2 py-1.5 text-xs font-semibold uppercase tracking-wider ${
+            theme === t.key ? "border-current" : "border-transparent hover:border-current/40"
           }`}
         >
           <span className="flex overflow-hidden rounded-full ring-1 ring-black/20" aria-hidden>
@@ -43,7 +43,7 @@ export default function ThemeSwitcher() {
               <span key={c} className="h-4 w-2" style={{ background: c }} />
             ))}
           </span>
-          <span className="hidden sm:inline">{t.name}</span>
+          <span className="sr-only sm:not-sr-only">{t.name}</span>
         </button>
       ))}
     </div>
